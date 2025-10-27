@@ -57,7 +57,7 @@ If everything is working, you should see something like this:
 1 passed in 0.07s
 ``` 
 
-## Notes
+## ‼️ Notes
 If you need info on the commands, help info is available:
 ```bash
 python3 make_emoji.py --help
