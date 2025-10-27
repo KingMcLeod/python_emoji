@@ -1,0 +1,11 @@
+# Python virtual environment
+testenv/
+jupyter_env/
+
+# Python caches
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local env files / secrets
+.env
