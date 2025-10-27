@@ -42,6 +42,8 @@ Example output:
 🚀 Lift off
 python3 make_emoji.py --name ":rocket:" --msg "Lift off"  0.05s user 0.01s system 97% cpu 0.060 total
 ```
+![Command Example Clip](assests/timeitclip.gif)
+
 
 ## ⚙️ Test
 Run the provided smoke test:
